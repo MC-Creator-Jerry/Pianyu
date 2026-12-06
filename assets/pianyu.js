@@ -373,7 +373,7 @@ PY.user = {
 
     if (!u) {
       wrap.innerHTML =
-        '<a class="login-btn" href="' + PY.esc(this.loginUrl()) + '">用小蓝页登录</a>' + '<button type="button" class="pwd-login-btn" style="margin-left:8px;cursor:pointer;background:none;border:0;color:inherit;text-decoration:underline;font:inherit">密码登录</button>';
+        '<a class="login-btn" href="' + PY.esc(this.loginUrl()) + '">登录/注册</a>';
       slot.appendChild(wrap);
       return;
     }
