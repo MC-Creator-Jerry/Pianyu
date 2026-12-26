@@ -18,8 +18,7 @@ function forbid() {
 }
 
 // 站长（SSO isAdmin）/ 管理员账户（pianyu_sid）/ 审核员（reviewer:list 中的 SSO 岛民）均可通过。
-// 注：pianyu_sid 来自 /api/admin/login（开放、无密码，见 login.js 注释），
-// 与「上新」面板同属「刻意公开」的管理模型，故此处一并放行。
+// 注：pianyu_sid 来自 /api/admin/login（密码校验，Pages secret PIANYU_ADMIN_PASSWORD）。
 async function resolveAdmin(request, env) {
   const sso = await getSession({ request, env });
   if (sso && sso.isAdmin) return true;
