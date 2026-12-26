@@ -6,7 +6,7 @@
 //   - islander whose SSO profile carries isAdmin -> owner / superuser
 //
 //  The separate admin cookie (pianyu_sid) is intentionally NOT
-//  trusted here: /api/admin/login is open, so anyone could grab it.
+//  trusted here: superuser is the OWNER's SSO identity only.
 //  Superuser is the OWNER's SSO identity, not a shared cookie.
 // ============================================================
 
