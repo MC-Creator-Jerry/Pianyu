@@ -5,7 +5,7 @@
 //
 //  管理员有两种来源（与 _lib/actor.js / admin/reports.js 的 resolveAdmin 一致）：
 //    1) 站长：小蓝页 SSO 会话（pianyu_uid）里 isAdmin=true；
-//    2) 管理员账户：pianyu_sid（/api/admin/login 开放登录）。
+//    2) 管理员账户：pianyu_sid（/api/admin/login 密码登录）。
 //  两者任一成立即 isAdmin=true。前端据此显示举报/管理面板。
 // ============================================================
 
