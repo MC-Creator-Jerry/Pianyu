@@ -5,7 +5,7 @@
 //  DELETE /api/admin/codes      -> { ok, removed }           清空码清单（慎用）
 //
 //  站长判定走 SSO 档案的 isAdmin（与 actor.js 一致），
-//  不信任 /api/admin/login 的共享 cookie（那个接口是开放的）。
+//  不信任 /api/admin/login 的共享 cookie（仅站长 SSO 可调用）。
 // ============================================================
 
 import { getSession } from '../../_lib/pyauth.js';
